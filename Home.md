@@ -14,8 +14,7 @@ LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니
 - [API 문서](API-Documentation)
 - [설치 가이드](Installation-Guide)
 - [향후 계획](Future-Plans)
-- [트러블슈팅](Troubleshooting)
-- [기여 가이드](Contributing-Guide)
+
 
 ## 👥 팀 소개
 
