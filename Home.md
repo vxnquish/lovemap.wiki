@@ -1,39 +1,20 @@
-## 🧩 주요 기능
+💘 LOVEMAP - RUREADYIMREADY
 
-- 🤖 **연애 상담**: 사용자의 고민을 입력받아, API와 연동해 AI가 자연스러운 조언을 제공합니다. 
-   
-   🔗 API 경로: POST /api/ai/consult
+연애에 어려움을 겪는 사람들을 위한 종합 연애 플랫폼
 
+🎯 프로젝트 개요
+LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니다. AI 기반 연애 상담, 데이트 장소 추천, 익명 커뮤니티를 통해 사용자들이 연애에 대한 고민을 해결하고 더 나은 관계를 만들어갈 수 있도록 돕습니다.
+📌 Quick Links
 
+[주요 기능 상세](https://github.com/vxnquish/OSSW_Ready/wiki/Home/Features-Detail)
+[기술 스택 및 아키텍처](https://github.com/vxnquish/OSSW_Ready/wiki/Home/Tech-Stack-Architecture)
+[개발 과정](https://github.com/vxnquish/OSSW_Ready/wiki/Home/Development-Process)
+[API 문서](https://github.com/vxnquish/OSSW_Ready/wiki/Home/API-Documentation)
+[설치 가이드](https://github.com/vxnquish/OSSW_Ready/wiki/Home/Installation-Guide)
 
-- 🗺️ **데이트 장소 추천**: 원하는 지역을 입력하면, 카카오맵 API와 연동하여 연인과 가기 좋은 추천 장소 리스트를 제공합니다. 
-   
-   🔗 API 경로: GET /api/place/recommend?location=이태원
+👥 팀 소개
 
- - 📝 **익명 게시판**: 자유롭게 연애 고민을 공유하고, 검색 및 태그 기능을 통해 다른 사용자들의 이야기를 볼 수 있는 익명 커뮤니티 공간입니다. 익명 댓글을 통해 주제에 대해 소통할 수 있습니다.
-
----
-
-
-## 🛠️ 사용된 기술 스택
-
-| 구분            | 기술                        | 설명                                                                 |
-|-----------------|-----------------------------|----------------------------------------------------------------------|
-| **프론트엔드**   | React + Vite                | 빠른 개발과 HMR을 위한 환경 구성                                     |
-|                 | JavaScript (JSX), CSS       | UI/UX 구성                                                            |
-| **백엔드**       | Java 17 + Spring Boot       | REST API 서버 구축                                                    |
-|                 | Gradle                      | Java 빌드 및 의존성 관리                                              |
-| **데이터베이스** | MySQL                       | 게시글/댓글/태그 정보 저장 및 조회                                     |
-|                 | Spring Data JPA             | 객체-관계 매핑(O/R Mapping) 및 CRUD 처리 자동화                        |
-| **API 연동**     | Together.ai (Groq 기반)     | GPT 기반 무료 연애 상담 AI API                                        |
-|                 | Kakao REST API              | 장소 키워드 검색 API (지도, 장소 추천 기능에 활용)                    |
-| **HTTP 통신**    | Fetch API                   | 프론트엔드에서 외부 API 요청                          |
-|                 | OkHttp, Gson                | 백엔드에서 외부 API 요청 및 JSON 파싱                                 |
-| **패키지 매니저**| npm                         | 프론트엔드 라이브러리 및 의존성 관리                                   |
-| **개발 도구**    | VSCode                      | 전체 프론트엔드 개발 환경                                             |
-|                 | IntelliJ IDEA               | 백엔드 개발 및 테스트 환경                                            |
-| **형상 관리**    | GitHub                | 프로젝트 버전 관리 및 팀 협업                                          |
-| **문서화**       | Notion                      | 기획, 기능 흐름 정리, 회의 기록 등의 협업 문서화 도구                   |
-
-
----
+프로젝트명: RUREADYIMREADY
+개발 기간: 2024년 하반기
+팀 구성: 프론트엔드, 백엔드 개발자
+목표: 연애 고민 해결을 위한 통합 플랫폼 구축
