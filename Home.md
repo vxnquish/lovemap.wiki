@@ -11,17 +11,17 @@ LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니
 - [주요 기능 상세](Features-Detail)
 - [기술 스택 및 아키텍처](Tech-Stack-Architecture)
 - [개발 과정](Development-Process)
-- [API 문서](API-Documentation)
-- [설치 가이드](Installation-Guide)
 - [향후 계획](Future-Plans)
 
 
 ## 👥 팀 소개
 
-- **프로젝트명**: RUREADYIMREADY
-- **개발 기간**: 2024년 하반기
-- **팀 구성**: 프론트엔드, 백엔드 개발자
-- **목표**: 연애 고민 해결을 위한 통합 플랫폼 구축
+- **프로젝트명**: RUREADYIMREADY - lovemap
+- **개발 기간**: CAU CSE 25-1 _ OSSW Team Project
+- **팀 구성**:
+<img width="741" alt="Screenshot 2025-06-16 at 12 15 43 AM" src="https://github.com/user-attachments/assets/32926244-469f-443b-bb2c-b7754ee23a0e" />
+
+- **목표**: 연애 고민 해결을 위한 종합 플랫폼 구축
 
 ## 🎥 시연 영상
 
