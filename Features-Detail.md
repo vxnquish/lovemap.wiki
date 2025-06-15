@@ -1,4 +1,4 @@
-![](https://github.com/vxnquish/OSSW_Ready/blob/main/README.md?plain=1#L73)# 🧩 주요 기능 상세
+🧩 주요 기능 상세
 
 ## 1. 🤖 AI 연애 상담
 
