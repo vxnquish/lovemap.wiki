@@ -74,7 +74,8 @@ CREATE TABLE comments (
 ---
 
 ## ERD (Entity Relationship Diagram)
-<img width="316" alt="Screenshot 2025-06-16 at 12 05 04 AM" src="https://github.com/user-attachments/assets/307ec3bb-9b70-481d-ae7d-1af2063bbd51" />
+![image](https://github.com/user-attachments/assets/8dc0f417-d9ef-4da9-91dc-98a61bd9181c)
+
 
 
 ---
