@@ -38,36 +38,43 @@
 ```sql
 -- 게시글 테이블
 CREATE TABLE forum_content (
-    id BIGINT AUTO_INCREMENT PRIMARY KEY,
-    title VARCHAR(255) NOT NULL,
-    content TEXT NOT NULL,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+  id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255) NOT NULL,
+  content TEXT NOT NULL,
+  created_at DATETIME NOT NULL
 );
 
 -- 태그 테이블
 CREATE TABLE tags (
-    id BIGINT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(50) UNIQUE NOT NULL
+  id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  value VARCHAR(12) NOT NULL UNIQUE
 );
 
 -- 게시글-태그 연결 테이블
 CREATE TABLE forum_tags (
-    forum_id BIGINT,
-    tag_id BIGINT,
-    PRIMARY KEY (forum_id, tag_id),
-    FOREIGN KEY (forum_id) REFERENCES forum_content(id),
-    FOREIGN KEY (tag_id) REFERENCES tags(id)
+  forum_content_id BIGINT NOT NULL,
+  tag_id BIGINT NOT NULL,
+  PRIMARY KEY (forum_content_id, tag_id),
+  FOREIGN KEY (forum_content_id) REFERENCES forum_content(id),
+  FOREIGN KEY (tag_id) REFERENCES tags(id)
 );
 
+INSERT INTO tags (id, value) VALUES
+(1, '연애'),
+(2, '이별'),
+(3, '데이트'),
+(4, '짝사랑'),
+(5, '고민'),
+(6, '썸'),
+(7, '결혼');
+
 -- 댓글 테이블
-CREATE TABLE comments (
-    id BIGINT AUTO_INCREMENT PRIMARY KEY,
-    forum_content_id BIGINT,
-    content TEXT NOT NULL,
-    anonymous_name VARCHAR(50),
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY (forum_content_id) REFERENCES forum_content(id)
+CREATE TABLE comment (
+                         id BIGINT PRIMARY KEY AUTO_INCREMENT,
+                         content TEXT NOT NULL,
+                         anonymous_name VARCHAR(50),
+                         created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                         forum_content_id BIGINT
 );
 ```
 
