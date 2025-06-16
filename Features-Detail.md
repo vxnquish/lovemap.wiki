@@ -60,6 +60,17 @@
 
 ###  5. **공유 기능**: 상담 결과를 익명 게시판에 공유 가능
 
+📤  사용자는 상담 결과를 **익명 게시판**에 공유 가능  
+   ⮕ 다른 사용자들과 고민을 나눌 수 있도록 연결됨
+
+   <img src="https://github.com/user-attachments/assets/7183dd0b-abb9-4b5c-a118-5204ef460dc6" alt="상담 공유하기 버튼 클릭" width="300"/>
+
+   <img src="https://github.com/user-attachments/assets/5f7a9064-1a31-4643-a06c-8a06348d7ddf" alt="상담 공유 게시글 작성 페이지" width="300"/>
+
+   <img src="https://github.com/user-attachments/assets/1b32f4d5-5764-439d-bc52-e948b7514d52" alt="게시판으로 이동되어 업로드 된 것을 확인" width="400"/>
+
+
+
 ### 기술적 구현
 - **Frontend**: React + Fetch API
 - **Backend**: Spring Boot + OkHttp
