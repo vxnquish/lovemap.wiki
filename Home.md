@@ -6,10 +6,10 @@
 LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니다. AI 기반 연애 상담, 데이트 장소 추천, 익명 커뮤니티를 통해 사용자들이 연애에 대한 고민을 해결하고 더 나은 관계를 만들어갈 수 있도록 돕습니다.
 
 ## 📌 Quick Links
-- [[주요 기능 상세](https://claude.ai/chat/Features-Detail)](Features-Detail)
-- [[기술 스택 및 아키텍처](https://claude.ai/chat/Tech-Stack-Architecture)](Tech-Stack-Architecture)
-- [[개발 과정](https://claude.ai/chat/Development-Process)](Development-Process)
-- [[향후 계획](https://claude.ai/chat/Future-Plans)](Future-Plans)
+- [주요 기능 상세](Features-Detail)
+- [기술 스택 및 아키텍처](Tech-Stack-Architecture)
+- [개발 과정](Development-Process)
+- [향후 계획](Future-Plans)
 
 ## 👥 팀 소개
 - **프로젝트명**: RUREADYIMREADY - lovemap
@@ -21,11 +21,13 @@ LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니
 
 #### 😇 이희재
 - **담당**: 개발(프론트엔드), PM
+- **상세**: 웹 디자인 (HTML, CSS, JSX)| KakaoMap API, 연애 상담 API 연결
 - **이메일**: gabinkicks@gmail.com
 - **GitHub**: [vxnquish](https://github.com/vxnquish)
 
 #### 😊 이예나
 - **담당**: 개발(백엔드)
+- **상세**: 데이트 코스 검색 API 연결 | 연애상담 및 코스 공유, 게시판 서비스
 - **이메일**: lyemee@naver.com
 - **GitHub**: [lyemee](https://github.com/lyemee)
 
@@ -33,7 +35,7 @@ LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니
 - **담당**: 문서화, 발표자료
 - **이메일**: gangjieun52@gmail.com
 
-#### 🐕 이래뒤
+#### 🏇 이레뒤
 - **담당**: 문서화
 - **이메일**: tseedambairedui@gmail.com
 - **GitHub**: [ireedui2004](https://github.com/ireedui2004)
