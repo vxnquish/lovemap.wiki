@@ -19,7 +19,7 @@
    └ 예: `"고백하고 싶은데 타이밍을 못 잡겠어요"`  
 ⮕ "상담하기" 버튼 클릭
 
-<img src="https://github.com/user-attachments/assets/51b28e4e-7abb-4469-8c6c-0d5422018c1b" alt="연애 고민 입력 후 상담하기 버튼 클릭" width="300"/>
+<img src="https://github.com/user-attachments/assets/51b28e4e-7abb-4469-8c6c-0d5422018c1b" alt="연애 고민 입력 후 상담하기 버튼 클릭" width="400"/>
 
 2. **AI 분석**: 입력된 내용을 자연어 처리하여 상황 분석
 
@@ -29,7 +29,7 @@
 
    ⮕ 입력 내용을 JSON 형태로 직렬화
 
-<img src="https://github.com/user-attachments/assets/88454c30-6222-4dc0-b8cf-6dacc556f848" alt="AI 답변 생성중" width="200"/>
+<img src="https://github.com/user-attachments/assets/88454c30-6222-4dc0-b8cf-6dacc556f848" alt="AI 답변 생성중" width="400"/>
 
 
 3. **조언 생성**: 상황에 맞는 구체적인 조언 생성
