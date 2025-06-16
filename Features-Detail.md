@@ -14,8 +14,11 @@
 
 ### 상세 프로세스
 1. **고민 입력**: 사용자가 텍스트로 연애 고민 작성
-<img src="https://github.com/user-attachments/assets/51b28e4e-7abb-4469-8c6c-0d5422018c1b" alt="연애 고민 입력 후 상담하기 버튼 클릭" width="200"/>
+<img src="https://github.com/user-attachments/assets/51b28e4e-7abb-4469-8c6c-0d5422018c1b" alt="연애 고민 입력 후 상담하기 버튼 클릭" width="300"/>
+
 2. **AI 분석**: 입력된 내용을 자연어 처리하여 상황 분석
+<img src="https://github.com/user-attachments/assets/51b28e4e-7abb-4469-8c6c-0d5422018c1b" alt="연애 고민 입력 후 상담하기 버튼 클릭" width="300"/>
+
 3. **조언 생성**: 상황에 맞는 구체적인 조언 생성
 4. **결과 표시**: 대화형 UI로 조언 내용 표시
 5. **공유 기능**: 상담 결과를 익명 게시판에 공유 가능
