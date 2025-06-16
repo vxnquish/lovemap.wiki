@@ -19,24 +19,24 @@ LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니
 
 ## 팀원 소개
 
-### 😇 이희재
+#### 😇 이희재
 - **담당**: 개발(프론트엔드), PM
 - **이메일**: gabinkicks@gmail.com
-- **GitHub**: [[vxnquish](https://github.com/vxnquish)](https://github.com/vxnquish)
+- **GitHub**: [vxnquish](https://github.com/vxnquish)
 
-### 😊 이예나
+#### 😊 이예나
 - **담당**: 개발(백엔드)
 - **이메일**: [lyemee](https://github.com/lyemee)@naver.com
 - **GitHub**: [lyemee](https://github.com/lyemee)
 
-### 🏝️ 강지은
+#### 🏝️ 강지은
 - **담당**: 문서화, 발표자료
 - **이메일**: gangjieun52@gmail.com
 
-### 🐕 이래뒤
+#### 🐕 이래뒤
 - **담당**: 문서화
 - **이메일**: tseedambairedui@gmail.com
-- **GitHub**: [[ireedui2004](https://github.com/ireedui2004)](https://github.com/ireedui2004)
+- **GitHub**: [ireedui2004](https://github.com/ireedui2004)
 
 ## 🎥 시연 영상
 - [[MVP 발표 영상](https://youtu.be/94d2qzj6E8A?si=mdpAPyKHpAt2F5He)](https://youtu.be/94d2qzj6E8A?si=mdpAPyKHpAt2F5He)
