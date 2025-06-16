@@ -3,10 +3,9 @@
 ## 1. 🤖 AI 연애 상담
 
 ### 기능 설명
-<img src="https://github.com/user-attachments/assets/161cf5f9-1fb1-442f-82a3-08a57d78f723" alt="홈화면 ⮕ 연애상담 페이지" width="200"/>
+<img src="https://github.com/user-attachments/assets/161cf5f9-1fb1-442f-82a3-08a57d78f723"alt="홈화면 ⮕ 연애상담 페이지" width="200"/>
 ⮕
-<img src="https://github.com/user-attachments/assets/0694d2e4-f74c-4de5-a922-bc2f1b4d9eee" alt="연애 상담 페이지" width="300"/>
-alt="AI 연애 상담 화면" width="300"/>
+<img src="https://github.com/user-attachments/assets/0694d2e4-f74c-4de5-a922-bc2f1b4d9eee"alt="연애 상담 페이지" width="300"/>
 
 - 사용자의 연애 고민을 AI가 분석하여 맞춤형 조언 제공
 - Together.ai (Groq 기반) API를 활용한 자연어 처리
