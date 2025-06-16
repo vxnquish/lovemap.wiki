@@ -26,7 +26,7 @@ LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니
 
 #### 😊 이예나
 - **담당**: 개발(백엔드)
-- **이메일**: [lyemee](https://github.com/lyemee)@naver.com
+- **이메일**: lyemee@naver.com
 - **GitHub**: [lyemee](https://github.com/lyemee)
 
 #### 🏝️ 강지은
