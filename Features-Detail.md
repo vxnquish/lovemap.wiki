@@ -21,14 +21,14 @@
 
 <img src="https://github.com/user-attachments/assets/51b28e4e-7abb-4469-8c6c-0d5422018c1b" alt="연애 고민 입력 후 상담하기 버튼 클릭" width="400"/>
 
-
-### 2. **AI 분석**: 입력된 내용을 자연어 처리하여 상황 분석
-
 💻 프론트엔드: 입력값을 백엔드로 전송
  
    └ `POST /api/ai/consult`
 
    ⮕ 입력 내용을 JSON 형태로 직렬화
+
+### 2. **AI 분석**: 입력된 내용을 자연어 처리하여 상황 분석
+
 
 🧠 백엔드: Spring Boot 서버에서  API 호출
   
