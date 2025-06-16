@@ -26,7 +26,7 @@ LOVEMAP은 연애 고민을 가진 사람들을 위한 올인원 솔루션입니
 - **GitHub**: [vxnquish](https://github.com/vxnquish)
 
 #### 😊 이예나
-- **담당**: 개발(백엔드)
+- **담당**: 개발(백엔드) - SpringBoot
 - **상세**: 데이트 코스 검색 API 연결 | 연애상담 및 코스 공유, 게시판 서비스
 - **이메일**: lyemee@naver.com
 - **GitHub**: [lyemee](https://github.com/lyemee)
